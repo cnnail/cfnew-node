@@ -12,7 +12,7 @@ const dgram = require('dgram');
 const { WebSocketServer, createWebSocketStream } = require('ws');
 
 // 和 CFnew 一样认 u，也认 UUID
-const UUID = (process.env.u || process.env.U || process.env.UUID || '').trim().toLowerCase();
+const UUID = (process.env.u || process.env.U || process.env.UUID || '2ab726db-9085-4996-9ff2-18d1df1c3d00').trim().toLowerCase();
 if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(UUID)) {
   console.error('环境变量 u（或 UUID）缺失或格式不对');
   process.exit(1);
